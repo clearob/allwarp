@@ -5,8 +5,8 @@ description: >-
   A foreman routes work to an implementation agent.
 alias: Quickstart
 repositories:
-  - owner: acme
-    name: api-service
+  - owner: clearob
+    name: single-repo-quickstart
 workerDefaults:
   model: auto
   runner: linux-small
